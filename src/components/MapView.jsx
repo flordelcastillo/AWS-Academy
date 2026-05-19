@@ -32,10 +32,11 @@ function makePin(color, border, size = 22, pulse = false) {
 }
 
 const icons = {
-  highlighted: makePin("#f59e0b", "#92400e", 30, true),
-  universidad: makePin(TYPE_META.universidad.color, TYPE_META.universidad.border, 22),
-  instituto:   makePin(TYPE_META.instituto.color,   TYPE_META.instituto.border,   22),
-  otro:        makePin(TYPE_META.otro.color,         TYPE_META.otro.border,         22),
+  highlighted:         makePin("#f59e0b", "#92400e", 30, true),
+  universidad_publica: makePin(TYPE_META.universidad_publica.color, TYPE_META.universidad_publica.border, 22),
+  universidad_privada: makePin(TYPE_META.universidad_privada.color, TYPE_META.universidad_privada.border, 22),
+  instituto:           makePin(TYPE_META.instituto.color,           TYPE_META.instituto.border,           22),
+  otro:                makePin(TYPE_META.otro.color,                TYPE_META.otro.border,                22),
 };
 
 function FlyTo({ target }) {

@@ -7,8 +7,14 @@ const highlighted = institutions.find((i) => i.highlighted);
 const others = institutions.filter((i) => !i.highlighted);
 const sorted = [highlighted, ...others.sort((a, b) => a.name.localeCompare(b.name, "es"))];
 
-const TYPES = ["all", "universidad", "instituto", "otro"];
-const TYPE_LABELS = { all: "Todas", ...Object.fromEntries(Object.entries(TYPE_META).map(([k, v]) => [k, v.label + "s"])) };
+const TYPES = ["all", "universidad_publica", "universidad_privada", "instituto", "otro"];
+const TYPE_LABELS = {
+  all: "Todas",
+  universidad_publica: "Univ. Públicas",
+  universidad_privada: "Univ. Privadas",
+  instituto: "Institutos",
+  otro: "Otros",
+};
 
 export default function App() {
   const [selected, setSelected] = useState(null);
